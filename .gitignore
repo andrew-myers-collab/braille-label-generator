@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+demo-out/
+view.scad
+.venv/
+build/
+dist/
+*.egg-info/

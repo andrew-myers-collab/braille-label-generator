@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="73.60mm" height="28.35mm" viewBox="0 -7.00 73.60 28.35">
+<text x="0" y="-2.5" font-family="sans-serif" font-size="4">Room 101</text>
+<rect x="0" y="0" width="73.60" height="14.35" fill="#f2f2f2" stroke="#000" stroke-width="0.3"/>
+<circle cx="7.175" cy="9.575" r="0.775" fill="#555"/>
+<circle cx="11.625" cy="4.775" r="0.775" fill="#555"/>
+<circle cx="11.625" cy="7.175" r="0.775" fill="#555"/>
+<circle cx="11.625" cy="9.575" r="0.775" fill="#555"/>
+<circle cx="14.025" cy="7.175" r="0.775" fill="#555"/>
+<circle cx="18.475" cy="4.775" r="0.775" fill="#555"/>
+<circle cx="18.475" cy="9.575" r="0.775" fill="#555"/>
+<circle cx="20.875" cy="7.175" r="0.775" fill="#555"/>
+<circle cx="25.325" cy="4.775" r="0.775" fill="#555"/>
+<circle cx="25.325" cy="9.575" r="0.775" fill="#555"/>
+<circle cx="27.725" cy="7.175" r="0.775" fill="#555"/>
+<circle cx="32.175" cy="4.775" r="0.775" fill="#555"/>
+<circle cx="32.175" cy="9.575" r="0.775" fill="#555"/>
+<circle cx="34.575" cy="4.775" r="0.775" fill="#555"/>
+<circle cx="45.875" cy="9.575" r="0.775" fill="#555"/>
+<circle cx="48.275" cy="4.775" r="0.775" fill="#555"/>
+<circle cx="48.275" cy="7.175" r="0.775" fill="#555"/>
+<circle cx="48.275" cy="9.575" r="0.775" fill="#555"/>
+<circle cx="52.725" cy="4.775" r="0.775" fill="#555"/>
+<circle cx="59.575" cy="7.175" r="0.775" fill="#555"/>
+<circle cx="61.975" cy="4.775" r="0.775" fill="#555"/>
+<circle cx="61.975" cy="7.175" r="0.775" fill="#555"/>
+<circle cx="66.425" cy="4.775" r="0.775" fill="#555"/>
+<text x="0" y="19.35" font-family="sans-serif" font-size="2.2">preset ada-2010: base 1.55 mm, height 0.75 mm, dot pitch 2.4 mm, cell pitch 6.85 mm</text>
+</svg>
