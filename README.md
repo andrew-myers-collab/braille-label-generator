@@ -1,5 +1,7 @@
 # braille-label-generator
 
+[![ci](https://github.com/andrew-myers-collab/braille-label-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/braille-label-generator/actions/workflows/ci.yml)
+
 Braille labels for rooms, drawers, and household items are expensive to order one at a time, and home-printed labels often have dots of the wrong size or spacing. `braillelabel` turns plain text into uncontracted Unified English Braille (UEB, grade 1) and writes a printable STL plate and an SVG preview. Dot sizes come from public specifications. It uses only the Python standard library.
 
 ## Quick start
@@ -49,7 +51,9 @@ SVG preview of `Room 101` (file: [docs/room-101.svg](docs/room-101.svg)):
 
 ![Room 101 preview](docs/room-101.svg)
 
-CI render of the STL (PNG from OpenSCAD, uploaded as the `demo-out-*` artifact of each Linux CI run): pending CI.
+CI render of the STL (PNG from OpenSCAD in GitHub Actions, real output; also uploaded as the `demo-out-*` artifact of each Linux CI run):
+
+![Room 101 label](docs/room-101.png)
 
 ## Dot presets
 
